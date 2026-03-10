@@ -1,0 +1,8 @@
+package org.carlos.forohub.repository;
+
+import org.carlos.forohub.domain.topico.Topico;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface TopicoRepository extends JpaRepository<Topico, Long> {
+    boolean existsByTituloAndMensaje(String titulo, String mensaje);
+}
